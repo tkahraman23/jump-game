@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3d3c9f24dd448cd4dbfa302f06b0eb9f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - platformPrefab: {instanceID: 0}
+  - movingPlatformPrefab: {instanceID: 0}
+  - trapPrefab: {instanceID: 0}
+  - rocketPrefab: {instanceID: 0}
+  - player: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
